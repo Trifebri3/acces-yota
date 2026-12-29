@@ -26,7 +26,7 @@ class DatabaseSeeder extends Seeder
         );
 
         AccessUser::updateOrCreate(
-            ['email' => 'eva.salsabila@siyota.org'],
+            ['email' => 'eva.salsabila@siyota.or.id'],
             [
                 'core_user_id' => (string) Str::uuid(),
                 'yota_id' => 'YT-000101',
@@ -45,7 +45,7 @@ class DatabaseSeeder extends Seeder
                 'source_app' => 'adm',
                 'category' => 'signature_required',
                 'body' => 'Surat Audiensi BPBD Kab. Bandung & Surat Percepatan PFmuda 2026 menunggu tanda tangan Ed25519.',
-                'action_url' => 'https://adm.siyota.org/dashboard',
+                'action_url' => 'https://adm.siyota.or.id/dashboard',
             ]
         );
 
@@ -55,7 +55,7 @@ class DatabaseSeeder extends Seeder
                 'source_app' => 'form',
                 'category' => 'review_required',
                 'body' => 'Tahap 01 Registration membutuhkan verifikasi berkas administrasi untuk lanjut ke Tahap 03 Interview.',
-                'action_url' => 'https://form.siyota.org',
+                'action_url' => 'https://form.siyota.or.id',
             ]
         );
     }

@@ -30,7 +30,7 @@ class AccessPortalTest extends TestCase
     public function test_admin_can_launch_app_toggle_favorite_and_manage_user_access(): void
     {
         $admin = AccessUser::where('email', 'trifebriansah321@gmail.com')->firstOrFail();
-        $staff = AccessUser::where('email', 'eva.salsabila@siyota.org')->firstOrFail();
+        $staff = AccessUser::where('email', 'eva.salsabila@siyota.or.id')->firstOrFail();
 
         $this->actingAs($admin)->get('/')->assertOk();
         $this->actingAs($admin)->post('/apps/form/favorite')->assertRedirect();
