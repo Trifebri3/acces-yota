@@ -107,13 +107,18 @@ export default function AccessLayout({ children }) {
             </aside>
 
             <div className="flex-1 md:pl-[252px] flex flex-col min-h-screen">
-                <header className="sticky top-0 z-20 bg-white/95 backdrop-blur border-b border-slate-200/70 px-4 py-3 md:px-8 flex items-center justify-between">
-                    <p className="text-sm text-slate-600 font-medium">
-                        One Identity · One Workspace · Connected Applications
-                    </p>
+                <header className="sticky top-0 z-20 bg-white/95 backdrop-blur border-b border-emerald-100 px-4 py-2.5 md:px-8 flex items-center justify-between gap-3">
+                    <div className="flex items-center gap-2.5">
+                        <span className="inline-flex items-center px-2.5 py-1 rounded-full bg-[#E8F3EB] border border-emerald-200 text-[#0D381E] text-[11px] font-extrabold tracking-wide">
+                            SIYOTA ACCESS
+                        </span>
+                        <p className="hidden sm:block text-xs text-slate-600 font-medium">
+                            Pusat Identitas &amp; SSO Aplikasi · <span className="font-mono text-[#144D29]">access.siyota.or.id</span>
+                        </p>
+                    </div>
                     <div className="flex items-center gap-3">
                         <span className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-[#144D29] text-xs font-semibold">
-                            ● Core Connected
+                            Core Connected
                         </span>
                         <Link href="/akun" className="h-8 w-8 rounded-full bg-[#144D29] text-white text-xs font-bold flex items-center justify-center">
                             {user.full_name?.slice(0, 2).toUpperCase()}
